@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="AlphabetPattern/AlphabetPattern.csproj" />
+  <Project Path="Armstrong/Armstrong.csproj" />
+  <Project Path="ConvertBinary/ConvertBinary.csproj" />
+  <Project Path="DiamondPattern/DiamondPattern.csproj" />
+  <Project Path="FibonacciSeries/FibonacciSeries.csproj" />
+  <Project Path="NaturalNumber/NaturalNumber.csproj" />
+  <Project Path="Palindrome/Palindrome.csproj" />
+  <Project Path="PatternA/PatternA.csproj" />
+  <Project Path="PrimeNumber/PrimeNumber.csproj" />
+  <Project Path="PrimeNumberWithinRange/PrimeNumberWithinRange.csproj" />
+  <Project Path="StrongNumbers/StrongNumbers.csproj" />
+  <Project Path="SumOfAll/SumOfAll.csproj" />
+</Solution>
